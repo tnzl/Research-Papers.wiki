@@ -1,14 +1,15 @@
-START
+**START**\
 DenseNets is an improvement on and inspiration from ResNets.
 
-Idea of paper:
-1. In resnets we add skip connections so as if layer doesnt learns atleast information is not lost. Here we explicitly concatenate pass initial features forward.
-2. r
-Hyperparams of arch:
-1. no of dense blocks
-2. growth rate
-3. zero layer-----paper idea??
+**Idea of paper:**
+* In resnets we add skip connections so as if layer doesnt learns atleast information is not lost. Here we explicitly concatenate pass initial features forward.
 
+**Hyperparams of arch:**
+> 1. no of dense blocks
+> 2. growth rate
+> 3. zero layer-----paper idea??
+
+**Note:**
 * “conv” layer shown in thetable corresponds the sequence BN-ReLU-Conv
 * traditional archs preserve some info and update some. resnets make it explicit by adding skip connections.
 * densenets can have very small growth rates as small as 12 for imgnets
@@ -18,9 +19,14 @@ Hyperparams of arch:
 > grads drying up in middle layer\
 * Regularizing effect by densenets. How?
 * less params; mostly better results
-* 
+* H(x) + x -- skip connection, how does it help to pass gradients easily?
+* Features of architecture:
+> DenseNet
+> Bottleneck before each conv3X3
+> Compression during transition
 
 
-Other links:
+
+Other links:\
 1. 
 
