@@ -5,11 +5,13 @@ DenseNets is an improvement on and inspiration from ResNets.
 * In resnets we add skip connections so as if layer doesnt learns atleast information is not lost. Here we explicitly concatenate pass initial features forward.
 
 **Hyperparams of arch:**
-> 1. no of dense blocks = 3
-> 2. growth rate = 12
+> 1. no of dense blocks = 3 or 4
+> 2. growth rate, k = 12, 24 or 40
 > 3. zero layer-----paper idea?? = 3x3 conv with channels = 2*growth rate with padding = same
-> 4. bottleneck features = 4*growth rate
-> 5. theta = 0.5
+> 4. bottleneck features = 4*k
+> 5. compression theta = 0.5
+
+
 
 **Notes:**
 * “conv” layer shown in thetable corresponds the sequence BN-ReLU-Conv
