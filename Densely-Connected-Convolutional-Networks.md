@@ -1,7 +1,9 @@
 **START**\
 DenseNets is an improvement on and inspiration from ResNets.
+
 **Implementation**:
 [repository](https://github.com/tnzl/DenseNet-TensorFlow)
+
 **Idea of paper:**
 * In resnets we add skip connections so as if layer doesnt learns atleast information is not lost. Here we explicitly concatenate pass initial features forward.
 
